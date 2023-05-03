@@ -3,8 +3,11 @@ https://developer.aliyun.com/article/784641
 
 https://blog.csdn.net/n88Lpo/article/details/109712400
 
-* Antlr解析
-* ClickHouse解析
+* Antlr解析：https://juejin.cn/post/7173818870644342820
+
+https://blog.csdn.net/wypblog/article/details/119745656
+
+* ClickHouse解析：https://blog.csdn.net/n88Lpo/article/details/109712400
 
 Python
 https://juejin.cn/post/7031902396377006110
