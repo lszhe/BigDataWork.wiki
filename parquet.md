@@ -58,6 +58,7 @@ public class ReadParquetByJava {
 ```
 Flink官方文档读取
 https://nightlies.apache.org/flink/flink-docs-release-1.17/docs/connectors/datastream/formats/parquet/
+中文文档https://www.bookstack.cn/read/flink-1.15-zh/ab2f19a0879d6239.md
 
 ### 使用datastream
 
